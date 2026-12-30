@@ -29,7 +29,7 @@ I like taking things apart and rebuilding them, from an AI agent platform to key
 
 - **[Eesa AI](https://eesa.ai)** — an AI agent platform live in production on web, iPhone and Android. **1,400+ commits** across backend, web, mobile and five add-ons since June 2026.
 - **[ZANYSURF Browser Agent](https://github.com/ZANYANBU/zanysurf-browser-agent)** — an autonomous browser agent, **published on Microsoft Edge Add-ons**.
-- **Three Mac apps you can download today** — [SlideView](https://github.com/ZANYANBU/SlideView/releases/latest), [Keyboard Strobe](https://github.com/ZANYANBU/keyboard-strobe/releases/latest) and [HapticMouse](https://github.com/ZANYANBU/haptic-mouse/releases/latest), each with a ready-to-run release.
+- **Two Mac apps you can download today** — [Keyboard Strobe](https://github.com/ZANYANBU/keyboard-strobe/releases/latest) and [HapticMouse](https://github.com/ZANYANBU/haptic-mouse/releases/latest), each with a ready-to-run release.
 - **168 automated tests across four projects**, and eight repositories that build and test on every push.
 - **Hardware** — a server rebuilt from e-waste that recovered **200 GB** of lost data, and a 20-year-old motorcycle back on the road.
 
@@ -90,7 +90,6 @@ shows up as green squares rather than source. I am happy to walk through any par
 **Building AI products**
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Agent tools](https://img.shields.io/badge/Agent_tool_design-6f42c1?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -98,7 +97,6 @@ shows up as green squares rather than source. I am happy to walk through any par
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
 **AI-assisted development**
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 
@@ -121,10 +119,10 @@ I build with AI coding agents every day, at Eesa and on my own projects: I scope
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ZANYANBU/SlideView"><img src="https://raw.githubusercontent.com/ZANYANBU/SlideView/main/docs/library.png" alt="SlideView library"></a>
-<h3><a href="https://github.com/ZANYANBU/SlideView">SlideView</a></h3>
+<a href="https://zanyanbu.github.io/SlideView/"><img src="https://zanyanbu.github.io/SlideView/library.png" alt="SlideView library"></a>
+<h3><a href="https://zanyanbu.github.io/SlideView/">SlideView</a></h3>
 A native macOS study app. Every lecture file in one dark, offline library, with an embedded Excalidraw board and a map of how your material connects.<br><br>
-<code>Swift</code> <code>AppKit</code> <code>WebKit</code> · 58 tests in CI · <a href="https://zanyanbu.github.io/SlideView/">website</a> · <a href="https://github.com/ZANYANBU/SlideView/releases/latest">download</a>
+<code>Swift</code> <code>AppKit</code> <code>WebKit</code> · 58 tests in CI · <a href="https://zanyanbu.github.io/SlideView/">website</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ZANYANBU/aether"><img src="https://raw.githubusercontent.com/ZANYANBU/aether/main/docs/screenshot.png" alt="Aether chat"></a>
@@ -170,9 +168,9 @@ Home security across several cameras: YOLO person detection, recorded clips, ema
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ZANYANBU/junkyard-pc-to-truenas"><img src="https://raw.githubusercontent.com/ZANYANBU/junkyard-pc-to-truenas/main/photos/first-boot-on-the-bench.jpeg" alt="A salvaged PC running open on a bench"></a>
-<h3><a href="https://github.com/ZANYANBU/junkyard-pc-to-truenas">Junkyard PC to TrueNAS server</a></h3>
-In first year I rebuilt a dead PC from e-waste: straightened bent CPU socket pins, replaced a swollen capacitor in the power supply, reflashed the BIOS, then recovered 200 GB from a wiped disk and turned the machine into a home server. <a href="https://zanyanbu.github.io/junkyard-pc-to-truenas/">Read the build log.</a>
+<a href="https://github.com/ZANYANBU/junkyard-home-server"><img src="https://raw.githubusercontent.com/ZANYANBU/junkyard-home-server/main/photos/first-boot-on-the-bench.jpeg" alt="A salvaged PC running open on a bench"></a>
+<h3><a href="https://github.com/ZANYANBU/junkyard-home-server">Junkyard PC to TrueNAS server</a></h3>
+In first year I rebuilt a dead PC from e-waste: straightened bent CPU socket pins, replaced a swollen capacitor in the power supply, reflashed the BIOS, then recovered 200 GB from a wiped disk and turned the machine into a home server. <a href="https://zanyanbu.github.io/junkyard-home-server/">Read the build log.</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ZANYANBU/tvs-centra-restoration"><img src="https://raw.githubusercontent.com/ZANYANBU/tvs-centra-restoration/main/photos/13-restored-and-running/02-restored-black-tvs-centra-night-hero-shot-IMG_E6488.jpg" alt="The restored TVS Centra at night"></a>

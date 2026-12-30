@@ -68,7 +68,7 @@ def rows(s, today):
         ("kv", "Uptime", uptime(today)),
         ("kv", "Host", "SRM Institute of Science and Technology"),
         ("kv", "Kernel", "Product Engineer @ Eesa AI"),
-        ("kv", "IDE", "VS Code, Xcode, Claude Code"),
+        ("kv", "IDE", "VS Code, Xcode"),
         ("gap",),
         ("kv", "Languages.Programming", "Python, Dart, Swift, TypeScript"),
         ("kv", "Languages.Computer", "HTML, CSS, SQL, JSON, YAML"),
