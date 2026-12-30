@@ -29,7 +29,7 @@ I like taking things apart and rebuilding them, from an AI agent platform to key
 
 - **[Eesa AI](https://eesa.ai)** — an AI agent platform live in production on web, iPhone and Android. **1,400+ commits** across backend, web, mobile and five add-ons since June 2026.
 - **[ZANYSURF Browser Agent](https://github.com/ZANYANBU/zanysurf-browser-agent)** — an autonomous browser agent, **published on Microsoft Edge Add-ons**.
-- **Two Mac apps you can download today** — [Keyboard Strobe](https://github.com/ZANYANBU/keyboard-strobe/releases/latest) and [HapticMouse](https://github.com/ZANYANBU/haptic-mouse/releases/latest), each with a ready-to-run release.
+- **Three Mac apps you can download today** — [SlideView](https://zanyanbu.github.io/SlideView/), [Keyboard Strobe](https://github.com/ZANYANBU/keyboard-strobe/releases/latest) and [HapticMouse](https://github.com/ZANYANBU/haptic-mouse/releases/latest), each ready to run.
 - **168 automated tests across four projects**, and eight repositories that build and test on every push.
 - **Hardware** — a server rebuilt from e-waste that recovered **200 GB** of lost data, and a 20-year-old motorcycle back on the road.
 
@@ -122,7 +122,7 @@ I build with AI coding agents every day, at Eesa and on my own projects: I scope
 <a href="https://zanyanbu.github.io/SlideView/"><img src="https://zanyanbu.github.io/SlideView/library.png" alt="SlideView library"></a>
 <h3><a href="https://zanyanbu.github.io/SlideView/">SlideView</a></h3>
 A native macOS study app. Every lecture file in one dark, offline library, with an embedded Excalidraw board and a map of how your material connects.<br><br>
-<code>Swift</code> <code>AppKit</code> <code>WebKit</code> · 58 tests in CI · <a href="https://zanyanbu.github.io/SlideView/">website</a>
+<code>Swift</code> <code>AppKit</code> <code>WebKit</code> · 58 tests in CI · <a href="https://zanyanbu.github.io/SlideView/">website</a> · <a href="https://zanyanbu.github.io/SlideView/SlideView.zip">download</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ZANYANBU/aether"><img src="https://raw.githubusercontent.com/ZANYANBU/aether/main/docs/screenshot.png" alt="Aether chat"></a>
