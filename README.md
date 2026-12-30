@@ -122,7 +122,7 @@ I build with AI coding agents every day, at Eesa and on my own projects: I scope
 <a href="https://zanyanbu.github.io/SlideView/"><img src="https://zanyanbu.github.io/SlideView/library.png" alt="SlideView library"></a>
 <h3><a href="https://zanyanbu.github.io/SlideView/">SlideView</a></h3>
 A native macOS study app. Every lecture file in one dark, offline library, with an embedded Excalidraw board and a map of how your material connects.<br><br>
-<code>Swift</code> <code>AppKit</code> <code>WebKit</code> · 58 tests in CI · <a href="https://zanyanbu.github.io/SlideView/">website</a> · <a href="https://zanyanbu.github.io/SlideView/SlideView.zip">download</a>
+<code>Swift</code> <code>AppKit</code> <code>WebKit</code> · 169 tests · <a href="https://zanyanbu.github.io/SlideView/">website</a> · <a href="https://github.com/ZANYANBU/SlideView-app/releases/latest">download</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ZANYANBU/aether"><img src="https://raw.githubusercontent.com/ZANYANBU/aether/main/docs/screenshot.png" alt="Aether chat"></a>
