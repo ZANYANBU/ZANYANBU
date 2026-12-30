@@ -36,11 +36,11 @@ I like taking things apart and rebuilding them, from an AI agent platform to key
 ## Recent activity
 
 <!-- recent-activity:start -->
+- **[SlideView-app](https://github.com/ZANYANBU/SlideView-app)** — Downloads of SlideView, a free offline study app for Mac  <sub>30 Dec 2026</sub>
+- **[portfolio](https://github.com/ZANYANBU/portfolio)** — My personal site: what I build, with links to every project.  <sub>30 Dec 2026</sub>
 - **[tvs-centra-restoration](https://github.com/ZANYANBU/tvs-centra-restoration)** — Father-and-son restoration of a 2004 TVS Centra (100,000+ km) using parts from a junkyard donor bike — LED headlight and AC-to-DC electrical conversion. A photo journal of the build.  <sub>29 Dec 2026</sub>
 - **[Certificates](https://github.com/ZANYANBU/Certificates)** — Certificates and verifiable badges I have earned, with links to check each one.  <sub>29 Dec 2026</sub>
 - **[Taskpilot](https://github.com/ZANYANBU/Taskpilot)** — Local-first Reddit automation dashboard: AI-drafted posts with Groq, trend discovery, auto-posting and engagement analytics. FastAPI + SQLite.  <sub>29 Dec 2026</sub>
-- **[home-tab-public](https://github.com/ZANYANBU/home-tab-public)** — Programs of our home server on a Samsung Galaxy Tab A7 Lite  <sub>29 Dec 2026</sub>
-- **[youtube-downloader](https://github.com/ZANYANBU/youtube-downloader)** — Paste a link, get one MP4 up to 4K with sound. A small app for Mac and Windows, built on yt-dlp and ffmpeg.  <sub>28 Dec 2026</sub>
 <!-- recent-activity:end -->
 
 ---
