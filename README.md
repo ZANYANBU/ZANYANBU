@@ -29,14 +29,14 @@ I like taking things apart and rebuilding them, from an AI agent platform to key
 
 - **[Eesa AI](https://eesa.ai)** — an AI agent platform live in production on web, iPhone and Android. **1,400+ commits** across backend, web, mobile and five add-ons since June 2026.
 - **[ZANYSURF Browser Agent](https://github.com/ZANYANBU/zanysurf-browser-agent)** — an autonomous browser agent, **published on Microsoft Edge Add-ons**.
-- **Three Mac apps you can download today** — [SlideView](https://zanyanbu.github.io/SlideView/), [Keyboard Strobe](https://github.com/ZANYANBU/keyboard-strobe/releases/latest) and [HapticMouse](https://github.com/ZANYANBU/haptic-mouse/releases/latest), each ready to run.
+- **Three apps you can download today** — [SlideView](https://zanyanbu.github.io/SlideView/) for Mac and Windows, and two for the Mac: [Keyboard Strobe](https://github.com/ZANYANBU/keyboard-strobe/releases/latest) and [HapticMouse](https://github.com/ZANYANBU/haptic-mouse/releases/latest), each ready to run.
 - **168 automated tests across four projects**, and eight repositories that build and test on every push.
 - **Hardware** — a server rebuilt from e-waste that recovered **200 GB** of lost data, and a 20-year-old motorcycle back on the road.
 
 ## Recent activity
 
 <!-- recent-activity:start -->
-- **[SlideView-app](https://github.com/ZANYANBU/SlideView-app)** — Downloads of SlideView, a free offline study app for Mac  <sub>30 Dec 2026</sub>
+- **[SlideView-app](https://github.com/ZANYANBU/SlideView-app)** — Downloads of SlideView, a free offline study app for Mac and Windows  <sub>30 Dec 2026</sub>
 - **[portfolio](https://github.com/ZANYANBU/portfolio)** — My personal site: what I build, with links to every project.  <sub>30 Dec 2026</sub>
 - **[tvs-centra-restoration](https://github.com/ZANYANBU/tvs-centra-restoration)** — Father-and-son restoration of a 2004 TVS Centra (100,000+ km) using parts from a junkyard donor bike — LED headlight and AC-to-DC electrical conversion. A photo journal of the build.  <sub>29 Dec 2026</sub>
 - **[Certificates](https://github.com/ZANYANBU/Certificates)** — Certificates and verifiable badges I have earned, with links to check each one.  <sub>29 Dec 2026</sub>
@@ -121,8 +121,8 @@ I build with AI coding agents every day, at Eesa and on my own projects: I scope
 <td width="50%" valign="top">
 <a href="https://zanyanbu.github.io/SlideView/"><img src="https://zanyanbu.github.io/SlideView/library.png" alt="SlideView library"></a>
 <h3><a href="https://zanyanbu.github.io/SlideView/">SlideView</a></h3>
-A native macOS study app. Every lecture file in one dark, offline library, with an embedded Excalidraw board and a map of how your material connects.<br><br>
-<code>Swift</code> <code>AppKit</code> <code>WebKit</code> · 169 tests · <a href="https://zanyanbu.github.io/SlideView/">website</a> · <a href="https://github.com/ZANYANBU/SlideView-app/releases/latest">download</a>
+A study app for Mac and Windows. Every lecture file in one dark, offline library, with an embedded Excalidraw board and a map of how your material connects.<br><br>
+<code>Swift</code> <code>AppKit</code> <code>Python</code> <code>WebView2</code> · 240 tests · <a href="https://zanyanbu.github.io/SlideView/">website</a> · <a href="https://github.com/ZANYANBU/SlideView-app/releases/latest">download for Mac or Windows</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ZANYANBU/aether"><img src="https://raw.githubusercontent.com/ZANYANBU/aether/main/docs/screenshot.png" alt="Aether chat"></a>
